@@ -29,3 +29,9 @@
 - Cloudfront
 - AWS WAF
 - ElastiCache
+
+###cfn-jinkeiから流用できそうなもの
+- vpc/： Private Subnetの設定追加
+- single/elb.rb： Auto Scalingの設定追加
+- params_keypair.rb: keypair設定
+- map_az_all.rb: AZ定義用なのでそのまま
