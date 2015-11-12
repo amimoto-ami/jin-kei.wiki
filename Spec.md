@@ -22,6 +22,8 @@
 - CloudWatch
   - Alarm
 - S3
+  - Media upload
+  - SnapShot
 
 ###Optional(なくても動く)
 - Cloudfront
