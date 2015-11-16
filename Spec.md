@@ -17,7 +17,6 @@
   - r3.large ~
   - Multi-AZ
 - Code Depoly
-- Code Commit
 - Route53
 - CloudWatch
   - Alarm
@@ -26,6 +25,7 @@
   - SnapShot
 
 ###Optional(なくても動く)
+- Code Commit
 - Cloudfront
 - AWS WAF
 - ElastiCache
@@ -35,3 +35,16 @@
 - single/elb.rb： Auto Scalingの設定追加
 - params_keypair.rb: keypair設定
 - map_az_all.rb: AZ定義用なのでそのまま
+
+##ユーザーが定義するパラメーター
+- ALL
+ - region
+- EC2
+ - keypair_name
+ - instance_size
+- RDS
+ - intance_size
+- Code Deploy
+ - Git リポジトリ
+- Route53
+ - domain
